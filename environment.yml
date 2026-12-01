@@ -12,4 +12,5 @@ dependencies:
   - pandas
   - python=3.10
   - samtools
+  - matplotlib
 prefix: /rhome/lsanc128/bigdata/.conda/envs/meta-detect

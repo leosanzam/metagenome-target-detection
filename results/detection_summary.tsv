@@ -1,0 +1,5 @@
+sample	injected	detected_target	true_positive	false_positive	false_negative	true_negative	recovery_pct	specificity_pct
+spike_0	0	0	0	0	0	10000	NA	100.0
+spike_10	10	10	10	0	0	10000	100.0	100.0
+spike_100	100	99	99	0	1	10000	99.0	100.0
+spike_1000	1000	987	987	0	13	10000	98.7	100.0
